@@ -6,4 +6,5 @@ Dated facts about the servers in the official MCP registry, from public records,
 - How we stay neutral: https://protocolprobe.com/principles
 - Check your own MCP server, or see which servers are on your machine: [protocolprobe-tools](https://github.com/protocolprobe/protocolprobe-tools)
 - The open dataset (CC BY 4.0): https://doi.org/10.5281/zenodo.23386799
+- What changed in the official MCP Registry list, one file per day (CC BY 4.0): [registry-changes](https://github.com/protocolprobe/registry-changes)
 - Questions and ideas: [Discussions](https://github.com/protocolprobe/protocolprobe-tools/discussions). A wrong fact: https://protocolprobe.com/contact
